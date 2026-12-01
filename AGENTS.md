@@ -113,16 +113,16 @@ _Explicit CLI palettes yield 10x lower human intervention rates:_
 
 ```bash
 # ◆ Project Verification & Native Toolchain
-npm start                                      # Launch production runtime
-npm run format                                 # Code style & formatting
-npm run version                                # Execute version
-npm run postversion                            # Execute postversion
-npm run deploy                                 # Execute deploy
-npm run publish                                # Execute publish
-npm run format:fix                             # Execute format:fix
-npm run test:e2e                               # Execute test:e2e
-npm run ci:e2e                                 # Execute ci:e2e
-npm run i18n:validate                          # Execute i18n:validate
+yarn start                                     # Launch production runtime
+yarn format                                    # Code style & formatting
+yarn version                                   # Execute version
+yarn postversion                               # Execute postversion
+yarn deploy                                    # Execute deploy
+yarn publish                                   # Execute publish
+yarn format:fix                                # Execute format:fix
+yarn test:e2e                                  # Execute test:e2e
+yarn ci:e2e                                    # Execute ci:e2e
+yarn i18n:validate                             # Execute i18n:validate
 
 # ◆ Project Verification & Agyis Quality Gates
 agyis test --diff                              # Run fast targeted tests for uncommitted changes
@@ -150,6 +150,18 @@ agyis remote exec <target> "<cmd>"             # Multiplexed SSH with login-shel
 agyis remote script <target> <file>            # Stdin script streaming (zero disk footprint)
 agyis remote triage <target>                   # Compact (<2KB) multi-component health report
 agyis sync                                     # Bi-directional telemetry synchronization
+
+# ◆ Custom Workspace Commands
+npm start                                      # Launch production runtime
+npm run format                                 # Code style & formatting
+npm run version                                # Execute version
+npm run postversion                            # Execute postversion
+npm run deploy                                 # Execute deploy
+npm run publish                                # Execute publish
+npm run format:fix                             # Execute format:fix
+npm run test:e2e                               # Execute test:e2e
+npm run ci:e2e                                 # Execute ci:e2e
+npm run i18n:validate                          # Execute i18n:validate
 ```
 
 <!-- End AGYIS-HARNESS -->
